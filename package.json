@@ -1,0 +1,23 @@
+{
+  "name": "quillstep",
+  "version": "0.1.0",
+  "description": "Quillstep: öğrenme uygulamaları için bağımsız TypeScript modülleri. XP ve seviye, seri, sınava göre günlük hedef, çalışma bloğu yerleştirme, soru doğrulama ve gerçek etkin süre sayacı.",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Emre Durmaz",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "example": "tsx examples/quickstart.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
